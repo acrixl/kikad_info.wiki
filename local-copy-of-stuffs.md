@@ -36,9 +36,9 @@ LibDir=/files/work/acr/kicad/std/kicad_sources/library-repos/kicad-library/libra
 
 and libs list at end file:
 
-LibName30=acrlib_conn
-LibName31=acrlib_ic
-LibName32=acrlib_mcpu
-LibName33=acrlib_pwr
-LibName34=acrlib_transformators
-LibName35=acrlib_transistors
+   LibName30=acrlib_conn
+   LibName31=acrlib_ic
+   LibName32=acrlib_mcpu
+   LibName33=acrlib_pwr
+   LibName34=acrlib_transformators
+   LibName35=acrlib_transistors
