@@ -22,7 +22,7 @@ here
 
 now move "kicad_sources" to some good location (/files/work/acr/kicad/std)
 
-now:
+after that copy fp-lib-table.for-pretty:
 
     cp /files/work/acr/kicad/std/kicad_sources/library-repos/kicad-library/template/fp-lib-table.for-pretty ~/.config/kicad/fp-lib-table
 
