@@ -1,24 +1,29 @@
 setup enviroment:
 
 download latest std & pretty stuffs
+
     kicad-4.0.1/scripts/library-repos-install.sh --install-or-update
 
 now stuffs dowloaded in ~/kicad_sources/library-repos
 
 here
  libs for eeshema
+
     ~/kicad_sources/library-repos/kicad-library/library
 
  old modules ?
+
     ~/kicad_sources/library-repos/kicad-library/modules
 
  packages3d
+
     ~/kicad_sources/library-repos/kicad-library/modules/packages3d
 
 
 now move "kicad_sources" to some good location (/files/work/acr/kicad/std)
 
 now:
+
     cp /files/work/acr/kicad/std/kicad_sources/library-repos/kicad-library/template/fp-lib-table.for-pretty ~/.config/kicad/fp-lib-table
 
  setup ~/.config/kicad/kicad_common
@@ -29,7 +34,8 @@ now:
  leave KICAD_PTEMPLATES=/opt/kicad/share/kicad/template/
 
 
-edit: /opt/kicad/share/kicad/template/kicad.pro
+
+edit: /opt/kicad/share/kicad/template/kicad.pro (assume kicad in /opt/kicad)
 add some libs for eeschema here:
 
     LibDir=/files/work/acr/kicad/std/kicad_sources/library-repos/kicad-library/library;/files/work/acr/kicad/acrlib
