@@ -1,4 +1,4 @@
-setup enviroment:
+example setup enviroment:
 
 download latest std & pretty stuffs
 
